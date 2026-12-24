@@ -1,0 +1,114 @@
+{
+  "about-team": {
+    "width": 1536,
+    "height": 1536
+  },
+  "avatar-1": {
+    "width": 160,
+    "height": 160
+  },
+  "avatar-2": {
+    "width": 160,
+    "height": 160
+  },
+  "avatar-3": {
+    "width": 160,
+    "height": 160
+  },
+  "careers-nurse": {
+    "width": 1536,
+    "height": 2304
+  },
+  "clinic-pearl-district": {
+    "width": 1536,
+    "height": 1024
+  },
+  "clinic-sellwood": {
+    "width": 1536,
+    "height": 1024
+  },
+  "cta-family": {
+    "width": 1024,
+    "height": 1280
+  },
+  "doctor-daniel-cho": {
+    "width": 1024,
+    "height": 1280
+  },
+  "doctor-marcus-ellery": {
+    "width": 1024,
+    "height": 1280
+  },
+  "doctor-nora-whitfield": {
+    "width": 1024,
+    "height": 1280
+  },
+  "doctor-priya-raman": {
+    "width": 1024,
+    "height": 1280
+  },
+  "guide-blood-pressure": {
+    "width": 1536,
+    "height": 1075
+  },
+  "guide-breakfast": {
+    "width": 1536,
+    "height": 863
+  },
+  "guide-fever": {
+    "width": 1536,
+    "height": 2195
+  },
+  "guide-first-visit": {
+    "width": 1536,
+    "height": 2195
+  },
+  "guide-sleep": {
+    "width": 1000,
+    "height": 1327
+  },
+  "hero": {
+    "width": 1536,
+    "height": 864
+  },
+  "patient-elena": {
+    "width": 1024,
+    "height": 1024
+  },
+  "patient-luis": {
+    "width": 1536,
+    "height": 2048
+  },
+  "patient-ruth": {
+    "width": 1536,
+    "height": 1536
+  },
+  "patient-theo": {
+    "width": 1536,
+    "height": 2048
+  },
+  "service-chronic": {
+    "width": 1536,
+    "height": 2195
+  },
+  "service-family": {
+    "width": 1536,
+    "height": 2195
+  },
+  "service-lab": {
+    "width": 1536,
+    "height": 1536
+  },
+  "service-pediatrics": {
+    "width": 1024,
+    "height": 1280
+  },
+  "service-telehealth": {
+    "width": 1536,
+    "height": 2048
+  },
+  "service-womens": {
+    "width": 1536,
+    "height": 2741
+  }
+}
