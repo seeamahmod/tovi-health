@@ -26,7 +26,7 @@ export function HelpCard() {
   return (
     <div className="grid justify-items-start gap-3 rounded-tile bg-white p-6 lg:p-7">
       <p className="t-h4">Still have a question?</p>
-      <p className="t-body">Our Portland front desk picks up from 7am to 7pm, seven days a week.</p>
+      <p className="t-body">Our Portland front desk picks up from 7am to 7pm on weekdays and 9am to 3pm on weekends.</p>
       <TextLink to={tel(mainPhone)}>Call {mainPhone}</TextLink>
     </div>
   );

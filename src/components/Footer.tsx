@@ -15,7 +15,7 @@ export function Footer() {
             <div className="-my-1.5">
               <Logo />
             </div>
-            <p className="t-body">Unhurried family medicine, pediatrics and diagnostics for Portland, Oregon — two clinics, seven days a week.</p>
+            <p className="t-body">Unhurried family medicine, pediatrics and diagnostics for Portland, Oregon — two clinics, one open every day.</p>
           </div>
           <div className="grid grid-cols-2 gap-x-6 gap-y-10 md:contents">
             {footerNav.map((column) => (

@@ -11,7 +11,7 @@ export function Locations() {
           <div className="grid gap-5 lg:max-w-[680px]">
             <Eyebrow index="07">Locations</Eyebrow>
             <h2 id="locations-title" data-breathe className="t-h2">
-              Two clinics in Pearl District & Sellwood, <em>open seven days</em>
+              Two clinics in Pearl District & Sellwood, <em>one open every day</em>
             </h2>
           </div>
           <p data-reveal className="t-body max-w-[560px] lg:w-[360px] lg:shrink-0">
