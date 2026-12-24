@@ -36,7 +36,7 @@ export function CareTeam() {
             <RoundButton icon={ArrowRightOutline18} label="More of the care team" tone={edge.end ? "sand" : "green"} disabled={edge.end} onClick={() => move(1)} />
           </div>
         </div>
-        <ul ref={rail} data-stagger className="rail -mx-5 gap-4 px-5 [scroll-padding-inline:20px] md:-mx-8 md:gap-6 md:px-8 lg:-mx-10 lg:px-10 desk:mx-0 desk:px-0 desk:[scroll-padding-inline:0]">
+        <ul ref={rail} data-stagger className="rail -mx-5 gap-4 px-5 [scroll-padding-inline:20px] md:-mx-8 md:gap-6 md:px-8 md:[scroll-padding-inline:32px] lg:-mx-10 lg:px-10 lg:[scroll-padding-inline:40px] desk:mx-0 desk:px-0 desk:[scroll-padding-inline:0]">
           {doctors.map((doctor) => (
             <li key={doctor.slug} className="w-[74vw] max-w-[312px] md:w-[282px] desk:w-[312px]">
               <DoctorCard doctor={doctor} sizes="312px" />
