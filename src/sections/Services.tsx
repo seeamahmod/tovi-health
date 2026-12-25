@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Collapse } from "../components/Accordion";
 import { ArrowIcon, cx, Divider, Eyebrow, Tag, TextLink } from "../components/ui";
-import { image } from "../data/images";
+import { focusStyle, image } from "../data/images";
 import { services } from "../data/services";
 
 const OPEN_FIRST = 1;
@@ -88,7 +88,7 @@ function ServiceRow({ index, open, toggle }: { index: number; open: boolean; tog
 /** On phones and tablets the photo sits inside the open row. */
 function Photo43({ index }: { index: number }) {
   const { image: name, alt } = services[index];
-  return <img {...image(name)} alt={alt} sizes="(width >= 768px) 600px, 100vw" loading="lazy" decoding="async" className="aspect-4/3 w-full rounded-tile object-cover object-[50%_25%] lg:hidden" />;
+  return <img {...image(name)} style={focusStyle(name)} alt={alt} sizes="(width >= 768px) 600px, 100vw" loading="lazy" decoding="async" className="aspect-4/3 w-full rounded-tile object-cover object-[50%_25%] lg:hidden" />;
 }
 
 /** Sticky photo. A new one opens from the centre like a slow breath in. */

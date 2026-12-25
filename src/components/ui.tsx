@@ -1,6 +1,6 @@
 import type { ComponentType, ReactNode, SVGProps } from "react";
 import { Link } from "react-router-dom";
-import { image, type ImageName } from "../data/images";
+import { focusStyle, image, type ImageName } from "../data/images";
 import { ArrowUpRightOutline18, CheckOutline18, StarGlyph18 } from "./icons";
 
 export type Icon = ComponentType<SVGProps<SVGSVGElement>>;
@@ -142,6 +142,7 @@ export function Photo({ name, alt, sizes, parallax, priority, className, imgClas
     <div data-parallax-img={parallax} className={cx("relative overflow-hidden bg-sand", className)}>
       <img
         {...image(name)}
+        style={focusStyle(name)}
         alt={alt}
         sizes={sizes}
         loading={priority ? undefined : "lazy"}

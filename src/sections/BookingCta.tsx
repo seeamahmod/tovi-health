@@ -46,7 +46,7 @@ export function BookingCta({
             alt={photo.alt}
             sizes="(width >= 1024px) 480px, 100vw"
             parallax={0.85}
-            className="aspect-square max-lg:order-first md:max-lg:aspect-video lg:aspect-auto"
+            className="aspect-square max-lg:order-first lg:aspect-auto"
             imgClassName="max-lg:object-[50%_25%]"
           />
         </div>

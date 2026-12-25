@@ -34,7 +34,8 @@ export function Hero() {
             sizes="(width >= 1366px) 1320px, 100vw"
             parallax={0.85}
             priority
-            className="h-[clamp(380px,62vw,620px)] rounded-tile md:rounded-panel"
+            className="aspect-[4/3] rounded-tile sm:aspect-auto sm:h-[clamp(380px,62vw,620px)] md:rounded-panel"
+            imgClassName="max-sm:object-[72%_50%]"
           />
           <div className="relative z-10 mx-3 -mt-16 md:mx-6 md:-mt-26 lg:absolute lg:inset-x-6 lg:bottom-6 lg:m-0">
             <BookingBar />

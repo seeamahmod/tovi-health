@@ -3,6 +3,7 @@ import { GuideCard, GuideMeta } from "../components/GuideCard";
 import { PageIntro } from "../components/PageIntro";
 import { SafetyNote } from "../components/SafetyNote";
 import { ButtonLink, Heading, Photo, Section } from "../components/ui";
+import { image } from "../data/images";
 import { anchorId, guideBySlug, guides } from "../data/guides";
 import { serviceBySlug } from "../data/services";
 import { NotFound } from "./NotFound";
@@ -12,6 +13,8 @@ export function GuideDetail() {
   if (!guide) return <NotFound />;
   const service = serviceBySlug(guide.service)!;
   const at = guides.indexOf(guide);
+  const { width, height } = image(guide.image);
+  const tall = height > width; // upright photos get a narrower frame, so faces stay whole
   const more = [1, 2, 3].map((n) => guides[(at + n) % guides.length]);
 
   return (
@@ -20,7 +23,7 @@ export function GuideDetail() {
         <GuideMeta guide={guide} />
       </PageIntro>
       <div className="wrap">
-        <Photo name={guide.image} alt={guide.alt} sizes="(width >= 1366px) 1320px, 100vw" parallax={0.88} priority className="h-[clamp(240px,42vw,540px)] rounded-tile md:rounded-panel" imgClassName="object-[50%_35%]" />
+        <Photo name={guide.image} alt={guide.alt} sizes="(width >= 1366px) 1320px, 100vw" parallax={0.88} priority className={`rounded-tile md:rounded-panel ${tall ? "mx-auto aspect-[4/3] max-w-[860px] md:aspect-[8/5]" : "h-[clamp(240px,42vw,540px)]"}`} imgClassName="object-[50%_35%]" />
       </div>
       <Section>
         <div className="grid gap-10 lg:grid-cols-[280px_minmax(0,720px)] lg:justify-between lg:gap-14 desk:grid-cols-[280px_minmax(0,720px)_200px]">

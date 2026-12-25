@@ -11,9 +11,9 @@ export function Story() {
   return (
     <section data-section="08" aria-labelledby="story-title" className="section-y">
       <div className="wrap">
-        <div className="flex flex-col gap-8 rounded-panel bg-green p-5 text-white md:p-8 lg:flex-row lg:items-center lg:gap-16 lg:p-12">
+        <div className="flex flex-col gap-8 rounded-panel bg-green p-5 text-white md:flex-row md:items-center md:p-8 lg:gap-16 lg:p-12">
           <div key={story.image} className={index ? "settle shrink-0" : "shrink-0"}>
-            <Photo name={story.image} alt={story.alt} sizes="(width >= 1024px) 400px, 100vw" parallax={0.9} className="aspect-[5/4] w-full rounded-tile md:aspect-[16/9] lg:aspect-auto lg:h-120 lg:w-[360px] desk:w-[400px]" imgClassName="max-lg:object-[50%_25%]" />
+            <Photo name={story.image} alt={story.alt} sizes="(width >= 1024px) 400px, 100vw" parallax={0.9} className="aspect-[5/4] w-full rounded-tile md:aspect-[3/4] md:w-[270px] lg:aspect-auto lg:h-120 lg:w-[360px] desk:w-[400px]" imgClassName="max-lg:object-[50%_25%]" />
           </div>
           <div className="flex min-w-0 flex-1 flex-col gap-7 lg:gap-9">
             <h2 id="story-title">
