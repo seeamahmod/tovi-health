@@ -4,13 +4,12 @@ import { EmptyState } from "../components/EmptyState";
 import { FilterPills, SelectField } from "../components/Fields";
 import { PageIntro } from "../components/PageIntro";
 import { Heading, Section, TextLink } from "../components/ui";
-import { doctors } from "../data/doctors";
+import { doctors, languages } from "../data/doctors";
 import { clinics, type ClinicSlug } from "../data/locations";
 import { services, type ServiceSlug } from "../data/services";
 import { stories } from "../data/stories";
 import { BookingCta } from "../sections/BookingCta";
 
-const languages = [...new Set(doctors.flatMap((d) => d.languages))].sort();
 const noFilter = { clinic: "all" as ClinicSlug | "all", service: "" as ServiceSlug | "", language: "", accepting: "all" as "all" | "yes" };
 
 export function DoctorsPage() {
@@ -26,7 +25,7 @@ export function DoctorsPage() {
 
   return (
     <>
-      <PageIntro current="Doctors" title="A small team," accent="on purpose" lead="Four clinicians, two clinics, one shared set of notes. Small enough that whoever picks up the phone knows who you mean." />
+      <PageIntro current="Doctors" title="A small team," accent="on purpose" lead="Eight clinicians, two clinics, one shared set of notes. Small enough that whoever picks up the phone knows who you mean." />
       <Section tone="white" label="Care team">
         <div className="grid gap-10 lg:gap-14">
           <div className="grid gap-6 rounded-tile bg-cream p-5 md:p-7 lg:grid-cols-[1fr_1fr_auto] lg:items-end">
@@ -69,6 +68,8 @@ export function DoctorsPage() {
             <Tip title="You want one doctor for the whole family">Dr. Raman sees every age, from newborns to grandparents.</Tip>
             <Tip title="You live with a long-term condition">Dr. Ellery runs the chronic care clinic and likes complicated medication lists.</Tip>
             <Tip title="The patient is under 18">Dr. Cho is a pediatrician. Bring the favorite toy, it gets examined too.</Tip>
+            <Tip title="A spot, a rash or a stubborn wart">Dr. Lin looks at skin most of the week and can treat small things on the day.</Tip>
+            <Tip title="Worry or low mood is the reason">Ines Duarte has time set aside for exactly that. No referral needed.</Tip>
             </dl>
             <TextLink to="/book">Or take the first opening</TextLink>
           </div>

@@ -1,6 +1,6 @@
 import { PageIntro } from "../components/PageIntro";
 import { Heading, Photo, Section, TextLink } from "../components/ui";
-import { doctors } from "../data/doctors";
+import { doctors, languages } from "../data/doctors";
 import { image } from "../data/images";
 import { Link } from "react-router-dom";
 import { stories } from "../data/stories";
@@ -16,8 +16,8 @@ const promises = [
 
 const numbers = [
   { value: "2", label: "Clinics, one set of notes" },
-  { value: "4", label: "Clinicians you can name" },
-  { value: "4", label: "Languages spoken by the team" },
+  { value: String(doctors.length), label: "Clinicians you can name" },
+  { value: String(languages.length), label: "Languages spoken by the team" },
   { value: "3", label: "Rings before we answer, at most" },
 ];
 
@@ -64,9 +64,9 @@ export function AboutPage() {
             <Heading title="The people" accent="behind the door" text="Every clinician here chose fewer, longer visits over a fuller calendar." />
             <TextLink to="/careers">Work with us</TextLink>
           </div>
-          <ul className="flex -space-x-5 md:-space-x-8">
+          <ul className="grid w-fit grid-cols-4 gap-y-3 pr-5 md:pr-8">
             {doctors.map((d) => (
-              <li key={d.slug} className="transition-transform duration-700 ease-breath hover:-translate-y-2">
+              <li key={d.slug} className="-mr-5 transition-transform duration-700 ease-breath hover:-translate-y-2 md:-mr-8">
                 <Link to={`/doctors/${d.slug}`} aria-label={d.name} className="block rounded-full">
                   <img {...image(d.image)} alt="" sizes="144px" loading="lazy" decoding="async" className="size-[26vw] max-h-36 max-w-36 rounded-full border-4 border-cream object-cover object-top" />
                 </Link>

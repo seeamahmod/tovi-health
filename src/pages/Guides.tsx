@@ -37,7 +37,7 @@ export function GuidesPage() {
               </li>
             ))}
             {topic === "All" && (
-              <li className="grid content-between justify-items-start gap-10 rounded-tile bg-mint p-6 md:p-8">
+              <li className="grid content-between justify-items-start gap-10 rounded-tile bg-mint p-6 md:p-8 lg:col-span-2">
                 <p className="t-h3">Is there something you wish a doctor would explain slowly?</p>
                 <TextLink to="/contact">Suggest a guide</TextLink>
               </li>

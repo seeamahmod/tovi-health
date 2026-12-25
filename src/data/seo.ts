@@ -37,7 +37,7 @@ const topics: PageMeta[] = [
   {
     path: "/services",
     title: "Primary Care, Pediatrics & Lab Services in Portland",
-    description: "Six services under one roof: family medicine, pediatrics, women’s health, chronic care, on-site lab and telehealth at two Portland clinics. Find your visit.",
+    description: "Eight services under one roof: family medicine, pediatrics, women’s health, chronic care, lab, telehealth, skin checks and mental health in Portland.",
     jsonLd: [itemList(services.map((s) => s.title))],
   },
   ...services.map((s) => ({
@@ -49,14 +49,14 @@ const topics: PageMeta[] = [
   {
     path: "/doctors",
     title: "Care Team: Portland Doctors & Pediatricians",
-    description: "Meet the doctors and nurse practitioner at Tovi Health in Portland. Filter by clinic, language or specialty and see who is accepting new patients.",
+    description: "Meet the eight clinicians at Tovi Health in Portland. Filter by clinic, language or specialty and see who is accepting new patients.",
     jsonLd: [itemList(doctors.map((d) => `${d.name}, ${d.specialty}`))],
   },
   ...doctors.map((d) => ({ path: `/doctors/${d.slug}`, title: d.metaTitle, description: d.metaDescription })),
   {
     path: "/prices",
     title: "Self-Pay Doctor Visit Prices in Portland, Oregon",
-    description: "The full self-pay price list for doctor visits, children’s checks and lab tests in Portland. New patient visits are $140. Add up your visit before you book.",
+    description: "The full self-pay price list for doctor visits, children’s checks, lab tests and small procedures in Portland. New patient visits are $140.",
   },
   {
     path: "/insurance",
@@ -87,7 +87,7 @@ const topics: PageMeta[] = [
   {
     path: "/guides",
     title: "Health Guides From Portland Family Doctors",
-    description: "Plain-language health guides on first visits, blood pressure, children’s fevers, sleep, lab results and breakfast. General advice, never a diagnosis.",
+    description: "Plain-language health guides on first visits, blood pressure, fevers, sleep, lab results, skin and mood. General advice, never a diagnosis.",
   },
   ...guides.map((g) => ({
     path: `/guides/${g.slug}`,

@@ -6,7 +6,7 @@ import { NextOpenings } from "../components/NextOpenings";
 import { PageIntro } from "../components/PageIntro";
 import { SafetyNote } from "../components/SafetyNote";
 import { ButtonLink, cx, Heading, Photo, Section } from "../components/ui";
-import { doctors } from "../data/doctors";
+import { doctors, type Doctor } from "../data/doctors";
 import { guideBySlug } from "../data/guides";
 import { serviceBySlug, type Service } from "../data/services";
 import { BookingCta } from "../sections/BookingCta";
@@ -15,7 +15,9 @@ import { NotFound } from "./NotFound";
 export function ServiceDetail() {
   const service = serviceBySlug(useParams().slug);
   if (!service) return <NotFound />;
-  const team = doctors.filter((d) => d.services.includes(service.slug));
+  // Clinicians who mainly do this kind of visit come first.
+  const lead = (d: Doctor) => Number(d.services[0] === service.slug);
+  const team = doctors.filter((d) => d.services.includes(service.slug)).sort((a, b) => lead(b) - lead(a));
   const guide = guideBySlug(service.guide)!;
   const [plain, accent] = service.heading;
 

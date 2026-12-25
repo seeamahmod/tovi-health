@@ -1,5 +1,6 @@
 import { useParams } from "react-router-dom";
-import { AcceptingTag, DoctorCard } from "../components/DoctorCard";
+import { AcceptingTag } from "../components/DoctorCard";
+import { DoctorRail } from "../components/DoctorRail";
 import { ChatBubbleOutline18, HeartOutline18 } from "../components/icons";
 import { NextOpenings } from "../components/NextOpenings";
 import { PageIntro } from "../components/PageIntro";
@@ -72,16 +73,9 @@ export function DoctorDetail() {
         </div>
       </Section>
       <Section tone="white">
-        <div className="grid gap-10 lg:gap-16">
+        <DoctorRail doctors={others}>
           <Heading title="The rest of" accent="the team" />
-          <ul className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
-            {others.map((other) => (
-              <li key={other.slug}>
-                <DoctorCard doctor={other} sizes="(width >= 1024px) 430px, (width >= 640px) 50vw, 100vw" />
-              </li>
-            ))}
-          </ul>
-        </div>
+        </DoctorRail>
       </Section>
     </>
   );

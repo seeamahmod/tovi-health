@@ -298,6 +298,108 @@ export const guides: Guide[] = [
     ],
     getHelp: "Food is slow medicine. Pressure or pain in the chest, pain spreading to an arm or the jaw, sudden shortness of breath or cold sweats need 911 immediately.",
   },
+  {
+    slug: "how-to-check-your-skin-at-home",
+    title: "How to check your skin at home, once a month",
+    metaTitle: "How to Check Your Skin at Home",
+    metaDescription: "A ten-minute monthly skin check: where to look, what the ABCDE letters mean for moles, how to keep track with photos, and when to have a spot seen.",
+    topic: "Everyday health",
+    minutes: 5,
+    image: "guide-skin-check",
+    alt: "Woman with sunscreen on her cheeks looking into a bathroom mirror",
+    excerpt: "Ten minutes, two mirrors and good light. You are not looking for a diagnosis, only for change.",
+    service: "skin-checks",
+    blocks: [
+      {
+        heading: "Choose a day you will remember",
+        paragraphs: [
+          "Once a month is a sensible rhythm for most people. After a shower works well, because you are undressed and the light is already on. Pick the first Sunday, or the day you pay rent.",
+          "The first time takes longest. You are learning your own map of moles, freckles and scars, and after that you are only checking what is different.",
+        ],
+      },
+      {
+        heading: "Work from top to toe",
+        list: [
+          "Face, ears, neck and scalp. Part the hair in sections, or ask somebody to help.",
+          "Chest, belly and both arms, including palms, nails and between the fingers.",
+          "Back, shoulders and the backs of your legs, using a hand mirror in front of a large one.",
+          "Legs and feet, including soles, toenails and between the toes.",
+        ],
+        after: "Skin cancer can appear in places that rarely see the sun, and on every skin tone, so do not skip the soles and nails.",
+      },
+      {
+        heading: "The ABCDE of moles",
+        list: [
+          "Asymmetry: one half does not match the other.",
+          "Border: the edge is uneven, notched or blurred.",
+          "Color: several shades in one spot, or a color unlike your other moles.",
+          "Diameter: larger than about 6 mm, the width of a pencil eraser, although some are smaller.",
+          "Evolving: it is changing in size, shape, color or feel.",
+        ],
+        after: "A spot that looks unlike all your others deserves a visit too, even if it passes every letter.",
+      },
+      {
+        heading: "Keep a simple record",
+        paragraphs: [
+          "Photograph any spot you are unsure about, in the same light, with a coin or ruler beside it. Note the date. Two photos a month apart tell a clinician more than the best description.",
+        ],
+      },
+      {
+        heading: "Look after the skin you have",
+        paragraphs: [
+          "Shade, a hat and long sleeves do a lot of the work. On skin that stays uncovered, use a broad-spectrum, water-resistant sunscreen of SPF 30 or higher, and put it on again about every two hours and after swimming or sweating. Clouds do not block all of the sun, not even in Portland.",
+        ],
+      },
+    ],
+    getHelp: "Book a visit soon for a spot that is new and growing, changing, itching or bleeding, or a sore that has not healed after a few weeks. Call 911 for a rash with trouble breathing or swelling of the face or throat.",
+  },
+  {
+    slug: "talk-to-your-doctor-about-anxiety-or-low-mood",
+    title: "How to talk to your doctor about anxiety or low mood",
+    metaTitle: "Talking to Your Doctor About Anxiety or Low Mood",
+    metaDescription: "How to start the conversation about anxiety or low mood: a first sentence, what to note beforehand, what your doctor may ask and what can happen next.",
+    topic: "Visits",
+    minutes: 5,
+    image: "guide-mental-visit",
+    alt: "Woman in a green coat writing in a notebook beside a cafe window",
+    excerpt: "You do not have to explain it well. You only have to say it out loud once.",
+    service: "mental-health",
+    blocks: [
+      {
+        heading: "Borrow a first sentence",
+        paragraphs: [
+          "The opening is the hard part, so prepare it. “I have not been feeling like myself” is enough. So is “I worry most of the day and I cannot turn it off.” If saying it feels impossible, write it on paper and hand the paper over. Doctors see that often.",
+          "Say it at the start of the visit, not at the door. You can also mention it when you book, simply by choosing a mental health visit.",
+        ],
+      },
+      {
+        heading: "Notes that help",
+        list: [
+          "When it began, and whether anything changed around that time.",
+          "How you sleep, eat and concentrate on an ordinary day.",
+          "What you have stopped doing that you used to enjoy.",
+          "Medicines, supplements, alcohol, cannabis and caffeine. Nobody is keeping score.",
+          "Anything that helps, even for an hour.",
+        ],
+        after: "A few words for each is plenty. A week of short notes beats one long memory.",
+      },
+      {
+        heading: "What your doctor may ask",
+        paragraphs: [
+          "Many clinics use a short questionnaire about the past two weeks. It is a starting point, not a verdict. Your doctor may also ask about your physical health, because thyroid problems, for example, can look a lot like low mood.",
+          "You will probably be asked directly whether you have thoughts of hurting yourself. It is a routine and caring question. An honest answer lets people help.",
+        ],
+      },
+      {
+        heading: "What can happen next",
+        paragraphs: [
+          "Common options are talking therapy, medicine, or both, along with changes to sleep, movement and daily load. Medicine for depression often needs several weeks to show its full effect, so a follow-up date matters. Do not stop it suddenly without speaking to your clinician.",
+          "If the first plan does not suit you, say so. Changing course is part of the process, not a failure of it.",
+        ],
+      },
+    ],
+    getHelp: "Ask for a visit if low mood or worry has lasted two weeks or more, or gets in the way of work, sleep or the people you love. If you have thoughts of harming yourself, call or text 988 at any hour. In immediate danger, call 911.",
+  },
 ];
 
 export const guideTopics: GuideTopic[] = ["Visits", "Everyday health", "Children", "Heart"];

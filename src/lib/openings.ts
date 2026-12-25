@@ -65,7 +65,7 @@ export function findOpenings({ clinic, service, doctor, days = 10 }: Query): Day
     const slots: Slot[] = [];
     for (let minutes = hours[0]; minutes <= hours[1] - 40; minutes += 20) {
       if (i === 0 && minutes < now.minutes + 60) continue;
-      const free = onDuty.find((d) => seeded(`${date}${minutes}${d.slug}${service}`) < 24);
+      const free = onDuty.find((d) => seeded(`${date}${minutes}${d.slug}${service}`) < 14);
       if (free) slots.push({ date, minutes, doctor: free.slug });
     }
     if (slots.length) result.push({ date, slots });

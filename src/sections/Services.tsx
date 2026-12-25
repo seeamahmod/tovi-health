@@ -1,15 +1,25 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Collapse } from "../components/Accordion";
-import { ArrowIcon, cx, Divider, Eyebrow, Tag, TextLink } from "../components/ui";
+import { ArrowLeftOutline18, ArrowRightOutline18 } from "../components/icons";
+import { ArrowIcon, cx, Divider, Eyebrow, RoundButton, Tag, TextLink } from "../components/ui";
 import { focusStyle, image } from "../data/images";
 import { services } from "../data/services";
 
 const OPEN_FIRST = 1;
+/** Rows in view on desktop, as in the design. The arrows shift the list to its last rows. Phones and tablets list every row. */
+const ROWS = 6;
+const LAST_START = Math.max(0, services.length - ROWS);
 
 export function Services() {
   const [open, setOpen] = useState(OPEN_FIRST);
   const [hovered, setHovered] = useState<number | null>(null);
+  const [start, setStart] = useState(0);
+  const showRows = (next: number) => {
+    setStart(next);
+    setHovered(null);
+    setOpen(next ? ROWS : OPEN_FIRST);
+  };
   const shown = hovered ?? (open < 0 ? OPEN_FIRST : open);
 
   return (
@@ -24,13 +34,19 @@ export function Services() {
           </div>
           <div data-reveal className="grid max-w-[560px] gap-5 lg:w-[360px] lg:shrink-0">
             <p className="t-body">One care team for every age — from a newborn’s first check-up to managing blood pressure at 70. Most visits are booked within the week, most labs are drawn on site.</p>
-            <TextLink to="/services">Explore all services</TextLink>
+            <div className="flex items-center justify-between gap-6">
+              <TextLink to="/services">Explore all services</TextLink>
+              <div className="-my-3.5 hidden gap-3 lg:flex">
+                <RoundButton icon={ArrowLeftOutline18} label="Previous services" tone={start ? "green" : "sand"} disabled={start === 0} onClick={() => showRows(0)} />
+                <RoundButton icon={ArrowRightOutline18} label="More services" tone={start ? "sand" : "green"} disabled={start === LAST_START} onClick={() => showRows(LAST_START)} />
+              </div>
+            </div>
           </div>
         </div>
         <div className="flex gap-12 desk:gap-20">
           <ul className="min-w-0 flex-1" onPointerLeave={() => setHovered(null)}>
             {services.map((service, i) => (
-              <li key={service.slug} onPointerEnter={(e) => e.pointerType === "mouse" && setHovered(i)}>
+              <li key={service.slug} className={cx((i < start || i >= start + ROWS) && "lg:hidden")} onPointerEnter={(e) => e.pointerType === "mouse" && setHovered(i)}>
                 <Divider />
                 <ServiceRow index={i} open={open === i} toggle={() => setOpen(open === i ? -1 : i)} />
               </li>
@@ -100,6 +116,7 @@ function ServicePhotos({ shown }: { shown: number }) {
           <img
             key={service.slug}
             {...image(service.image)}
+            style={focusStyle(service.image)}
             alt={i === shown ? service.alt : ""}
             sizes="480px"
             loading="lazy"

@@ -1,6 +1,6 @@
 import type { ImageName } from "./images";
 
-export type ServiceSlug = "family-medicine" | "pediatrics" | "womens-health" | "chronic-care" | "lab-diagnostics" | "telehealth";
+export type ServiceSlug = "family-medicine" | "pediatrics" | "womens-health" | "chronic-care" | "lab-diagnostics" | "telehealth" | "skin-checks" | "mental-health";
 
 export type Service = {
   slug: ServiceSlug;
@@ -193,6 +193,62 @@ export const services: Service[] = [
       { q: "What if the video fails?", a: "We switch to a phone call within a minute or two. You are not charged twice." },
     ],
     guide: "how-to-check-blood-pressure-at-home",
+  },
+  {
+    slug: "skin-checks",
+    name: "Skin checks",
+    title: "Skin checks & minor procedures",
+    image: "service-skin",
+    alt: "Doctor in a white coat examining a spot on a man’s upper arm through a dermatoscope",
+    summary: "Full skin checks, changing moles, stubborn rashes, warts and small removals, looked at closely and explained on the spot, with a referral when you need a specialist.",
+    tags: ["Skin checks", "Moles", "Rashes", "Warts & skin tags"],
+    price: "from $90",
+    duration: "20 to 40 minutes",
+    metaTitle: "Skin Checks & Minor Procedures in Portland",
+    metaDescription: "Skin checks, mole and rash visits, wart freezing and small removals at two Portland clinics. Clear self-pay prices and quick referrals when needed.",
+    heading: ["Skin checks by someone", "who looks twice"],
+    intro: "Most spots turn out to be harmless. The useful part is knowing which ones are not, so we look with a proper lens, compare with your photos and tell you what we think before you get dressed.",
+    covers: [
+      { title: "Full skin checks", text: "Scalp to soles, with a second look at anything that has changed. You choose which areas are examined." },
+      { title: "Moles and new spots", text: "A close look through a dermatoscope and, if there is any doubt, a biopsy or a specialist." },
+      { title: "Rashes, eczema and acne", text: "What it is, what may set it off, and a routine short enough to keep." },
+      { title: "Small procedures", text: "Freezing warts, removing skin tags and closing minor cuts, with the price agreed first." },
+    ],
+    visit: ["You point out what worries you, photos welcome.", "We examine the skin under good light and a lens.", "If a sample would help, we explain why and ask first.", "You leave knowing what to watch and when to come back."],
+    goElsewhere: "A rash with trouble breathing or swelling of the face or throat needs 911. So does a deep wound or bleeding that will not stop with firm pressure.",
+    faqs: [
+      { q: "Do I need a dermatologist instead?", a: "Often not to begin with. We can assess most common skin problems and take a biopsy. If a spot looks suspicious or a problem is complex, we refer you to a dermatologist and send our notes along." },
+      { q: "Is a removal done on the same day?", a: "Small things such as warts and skin tags often are. A biopsy sample goes to an outside pathology lab, which bills separately, and we call you when the report is in." },
+    ],
+    guide: "how-to-check-your-skin-at-home",
+  },
+  {
+    slug: "mental-health",
+    name: "Mental health",
+    title: "Mental health & everyday stress",
+    image: "service-mental",
+    alt: "Clinician in a blue blazer listening to a patient in a calm room with two armchairs",
+    summary: "A place to talk about anxiety, low mood, stress and sleep, with a clinician who works beside your family doctor and shares the same notes, if you agree.",
+    tags: ["Anxiety", "Low mood", "Stress", "Medication reviews"],
+    price: "from $90",
+    duration: "20 to 40 minutes",
+    metaTitle: "Mental Health Care in Portland, Oregon",
+    metaDescription: "Support for anxiety, low mood, stress and sleep at two Portland clinics, beside your family doctor. 40-minute first visits at clear self-pay prices.",
+    heading: ["Mental health care,", "down the hall"],
+    intro: "People often bring up worry or low mood in the last two minutes of a visit about something else. Here it gets a visit of its own, in the same building, with the door closed and the phone off.",
+    covers: [
+      { title: "Anxiety and worry", text: "From a mind that will not switch off to sudden waves of panic, with practical steps to start this week." },
+      { title: "Low mood and depression", text: "Careful questions, a check for physical causes and a plan with a date to meet again." },
+      { title: "Stress and big changes", text: "Work, new parenthood, grief or a move. You do not need a diagnosis to book." },
+      { title: "Medication reviews", text: "Starting, adjusting or stopping a medicine with somebody watching how it goes." },
+    ],
+    visit: ["You choose where to begin, and what to leave for later.", "We ask about sleep, energy, health and daily life.", "Together we compare talking therapy, medicine and small changes.", "We book the next check-in before you go."],
+    goElsewhere: "If you are thinking about harming yourself, call or text 988 now. It is free and open day and night. If you or someone else is in immediate danger, call 911.",
+    faqs: [
+      { q: "Is this the same as weekly therapy?", a: "No. We offer assessment, short follow-up visits and medication care. If weekly therapy would suit you, we help you find a therapist and stay in touch with them if you wish." },
+      { q: "Who sees my notes?", a: "The Tovi clinicians involved in your care share one record. Tell us if something is sensitive and we talk through how it is written down and who can read it." },
+    ],
+    guide: "talk-to-your-doctor-about-anxiety-or-low-mood",
   },
 ];
 

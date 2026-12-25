@@ -9,7 +9,7 @@ export function ServicesPage() {
     <>
       <PageIntro
         current="Services"
-        title="Six services,"
+        title="Eight services,"
         accent="one team that talks to each other"
         lead="Most visits at Tovi touch more than one of these. Pick the closest match and we sort out the rest when you arrive."
         aside={

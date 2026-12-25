@@ -35,9 +35,21 @@
     "width": 1024,
     "height": 1280
   },
+  "doctor-grace-lin": {
+    "width": 1280,
+    "height": 1600
+  },
+  "doctor-ines-duarte": {
+    "width": 1280,
+    "height": 1600
+  },
   "doctor-marcus-ellery": {
     "width": 1024,
     "height": 1280
+  },
+  "doctor-mateo-alvarado": {
+    "width": 1280,
+    "height": 1600
   },
   "doctor-nora-whitfield": {
     "width": 1024,
@@ -46,6 +58,10 @@
   "doctor-priya-raman": {
     "width": 1024,
     "height": 1280
+  },
+  "doctor-tom-ashby": {
+    "width": 1280,
+    "height": 1600
   },
   "guide-blood-pressure": {
     "width": 1536,
@@ -62,6 +78,14 @@
   "guide-first-visit": {
     "width": 1536,
     "height": 2195
+  },
+  "guide-mental-visit": {
+    "width": 1536,
+    "height": 1024
+  },
+  "guide-skin-check": {
+    "width": 1536,
+    "height": 1920
   },
   "guide-sleep": {
     "width": 1000,
@@ -99,9 +123,17 @@
     "width": 1536,
     "height": 1536
   },
+  "service-mental": {
+    "width": 1536,
+    "height": 2194
+  },
   "service-pediatrics": {
     "width": 1024,
     "height": 1280
+  },
+  "service-skin": {
+    "width": 1536,
+    "height": 2194
   },
   "service-telehealth": {
     "width": 1536,

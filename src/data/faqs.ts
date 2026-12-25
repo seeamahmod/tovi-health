@@ -37,7 +37,7 @@ export const faqGroups: FaqGroup[] = [
     title: "Records and access",
     items: [
       { q: "Can you get my records from another clinic?", a: "Yes. You sign a release at your first visit and we request them for you. It usually takes one to two weeks." },
-      { q: "Do you have interpreters?", a: "We offer phone interpreters at no cost. Our clinicians also speak Tamil, French and Korean." },
+      { q: "Do you have interpreters?", a: "We offer phone interpreters at no cost. Our clinicians also speak Tamil, French, Korean, Spanish, Portuguese and Mandarin." },
       { q: "Are the clinics wheelchair accessible?", a: "Both have step-free entrances, wide doors and accessible restrooms. If you need anything else, tell us when you book." },
     ],
   },

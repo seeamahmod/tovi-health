@@ -1,5 +1,5 @@
 import { useParams } from "react-router-dom";
-import { DoctorCard } from "../components/DoctorCard";
+import { DoctorRail } from "../components/DoctorRail";
 import { HoursTable } from "../components/HoursTable";
 import { NextOpenings } from "../components/NextOpenings";
 import { OpenStatus } from "../components/OpenStatus";
@@ -80,14 +80,9 @@ export function LocationDetail() {
       </Section>
       <Section>
         <div className="grid gap-10 lg:gap-16">
-          <Heading title="Faces you will see" accent={`in ${clinic.area}`} />
-          <ul className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-flow-col lg:auto-cols-fr">
-            {team.map((doctor) => (
-              <li key={doctor.slug}>
-                <DoctorCard doctor={doctor} sizes="(width >= 1024px) 430px, (width >= 640px) 50vw, 100vw" />
-              </li>
-            ))}
-          </ul>
+          <DoctorRail doctors={team} onCream>
+            <Heading title="Faces you will see" accent={`in ${clinic.area}`} />
+          </DoctorRail>
           <TextLink to={`/locations/${other.slug}`} className="w-fit">
             Closer to {other.area}? See that clinic
           </TextLink>

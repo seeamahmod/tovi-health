@@ -7,7 +7,7 @@ export const priceGroups: PriceGroup[] = [
   {
     id: "visits",
     title: "Visits",
-    text: "Time with a doctor or nurse practitioner, in person or by video.",
+    text: "Time with a clinician, in person or by video. Skin and mental health visits cost the same as any other.",
     items: [
       { id: "new-patient", name: "New patient visit", note: "40 minutes · includes your care plan", amount: 140 },
       { id: "follow-up", name: "Follow-up visit", note: "20 minutes · in person", amount: 90 },
@@ -36,6 +36,16 @@ export const priceGroups: PriceGroup[] = [
       { id: "a1c", name: "A1C", note: "Three-month blood sugar average", amount: 24 },
       { id: "rapid", name: "Rapid strep, flu or COVID-19 swab", note: "Per test · result before you leave", amount: 28 },
       { id: "ecg", name: "ECG", note: "10 minutes · read the same day", amount: 55 },
+    ],
+  },
+  {
+    id: "procedures",
+    title: "Skin & minor procedures",
+    text: "Added to a visit, and only after you have agreed to it.",
+    items: [
+      { id: "freezing", name: "Wart or skin tag freezing", note: "Up to three spots", amount: 60 },
+      { id: "biopsy", name: "Skin biopsy", note: "Outside pathology lab bills separately", amount: 150, from: true },
+      { id: "stitches", name: "Stitches for a small cut", note: "Removal visit included", amount: 130, from: true },
     ],
   },
 ];

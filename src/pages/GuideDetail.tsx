@@ -62,7 +62,7 @@ export function GuideDetail() {
             <div className="grid justify-items-start gap-5 border-t-2 border-line pt-8">
               <p className="t-body">This guide is general information. It cannot diagnose you, and it does not know your history. Please talk to a clinician about your own situation.</p>
               <ButtonLink to={`/services/${service.slug}`} tone="secondary">
-                About {service.name.toLowerCase()} visits
+                About {service.name.toLowerCase().replace(/checks$/, "check")} visits
               </ButtonLink>
             </div>
           </div>
