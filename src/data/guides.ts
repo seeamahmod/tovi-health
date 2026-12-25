@@ -69,7 +69,7 @@ export const guides: Guide[] = [
   {
     slug: "how-to-check-blood-pressure-at-home",
     title: "How to check your blood pressure at home",
-    metaTitle: "How to Check Your Blood Pressure at Home, Step by Step",
+    metaTitle: "How to Check Your Blood Pressure at Home",
     metaDescription: "A calm routine for home blood pressure readings: choosing a cuff, sitting correctly, when to measure and which numbers to share with your doctor.",
     topic: "Heart",
     minutes: 5,
@@ -209,7 +209,7 @@ export const guides: Guide[] = [
   {
     slug: "what-a-basic-blood-panel-measures",
     title: "What a basic blood panel measures",
-    metaTitle: "What Does a Basic Blood Panel Measure? CBC, CMP, Lipids",
+    metaTitle: "What Does a Basic Blood Panel Measure?",
     metaDescription: "A plain-language look at the CBC, metabolic panel and lipid panel: what each one measures, how to prepare, and why one flagged number is rarely the story.",
     topic: "Visits",
     minutes: 5,

@@ -28,10 +28,10 @@ const faqPage = (items: Faq[]) =>
 const itemList = (names: string[]) => schema("ItemList", { itemListElement: names.map((name, i) => ({ "@type": "ListItem", position: i + 1, name })) });
 
 /** One entry per real URL. The build pre-renders each one and lists it in the sitemap. */
-export const pages: PageMeta[] = [
+const topics: PageMeta[] = [
   {
     path: "/",
-    title: "Family Doctors in Portland, Oregon | Tovi Health",
+    title: "Family Doctors in Portland, Oregon",
     description: "Portland family doctors with 40-minute visits. Primary care, pediatrics and same-week diagnostics in the Pearl District and Sellwood, at clear prices.",
   },
   {
@@ -48,7 +48,7 @@ export const pages: PageMeta[] = [
   })),
   {
     path: "/doctors",
-    title: "Portland Family Doctors & Pediatricians | Care Team",
+    title: "Care Team: Portland Doctors & Pediatricians",
     description: "Meet the doctors and nurse practitioner at Tovi Health in Portland. Filter by clinic, language or specialty and see who is accepting new patients.",
     jsonLd: [itemList(doctors.map((d) => `${d.name}, ${d.specialty}`))],
   },
@@ -60,18 +60,18 @@ export const pages: PageMeta[] = [
   },
   {
     path: "/insurance",
-    title: "Accepted Health Insurance Plans | Oregon & Washington",
+    title: "Insurance Plans Accepted in Oregon & Washington",
     description: "Check whether your health plan is in-network at Tovi Health. Search 20+ Oregon and Washington plans and learn what copays and deductibles mean.",
   },
   {
     path: "/locations",
-    title: "Clinic Locations in Portland: Pearl District & Sellwood",
+    title: "Clinics in Pearl District & Sellwood, Portland",
     description: "Two family clinics in Portland, one in the Pearl District and one in Sellwood. Compare opening hours, parking, services and which doctors work where.",
   },
   ...clinics.map((c) => ({ path: `/locations/${c.slug}`, title: c.metaTitle, description: c.metaDescription })),
   {
     path: "/first-visit",
-    title: "Your First Visit: What to Expect at Tovi Health",
+    title: "Your First Visit: What to Expect",
     description: "What happens at a first doctor visit at Tovi, from booking online to follow-up messages. See the 40-minute plan and tick off what to bring with you.",
   },
   {
@@ -81,12 +81,12 @@ export const pages: PageMeta[] = [
   },
   {
     path: "/about",
-    title: "About Tovi Health: Unhurried Family Medicine",
+    title: "About Us: Unhurried Family Medicine",
     description: "Why Tovi Health books 40-minute visits, keeps patient lists small and prints its prices. The ideas behind an unhurried family clinic in Portland.",
   },
   {
     path: "/guides",
-    title: "Health Guides From Portland Family Doctors | Tovi",
+    title: "Health Guides From Portland Family Doctors",
     description: "Plain-language health guides on first visits, blood pressure, children’s fevers, sleep, lab results and breakfast. General advice, never a diagnosis.",
   },
   ...guides.map((g) => ({
@@ -97,7 +97,7 @@ export const pages: PageMeta[] = [
   })),
   {
     path: "/careers",
-    title: "Clinic Jobs in Portland, Oregon | Careers at Tovi",
+    title: "Clinic Jobs and Careers in Portland, Oregon",
     description: "Work at a clinic that gives patients time. See sample roles for doctors, medical assistants, lab and front desk staff at our two Portland clinics.",
   },
   {
@@ -108,12 +108,12 @@ export const pages: PageMeta[] = [
   },
   {
     path: "/contact",
-    title: "Contact Tovi Health: Phone, Hours & Front Desk",
+    title: "Contact: Phone, Hours & Front Desk",
     description: "Reach the front desk at our Pearl District or Sellwood clinic in Portland. Phone numbers, opening hours and a message form for non-urgent questions.",
   },
   {
     path: "/patient-portal",
-    title: "Patient Portal & Tovi App: Results and Messages",
+    title: "Patient Portal & App: Results and Messages",
     description: "What the Tovi patient app does: results with notes, messages answered in one business day, refills and visit summaries. How to get access after a visit.",
   },
   {
@@ -123,26 +123,31 @@ export const pages: PageMeta[] = [
   },
   {
     path: "/privacy",
-    title: "Website Privacy: No Cookies, No Tracking | Tovi",
+    title: "Website Privacy: No Cookies, No Tracking",
     description: "This concept website sets no cookies, runs no trackers and never sends what you type into its demo forms. Read how the booking and contact pages work.",
   },
   {
     path: "/hipaa",
-    title: "HIPAA Notice of Privacy Practices (Sample) | Tovi",
+    title: "HIPAA Notice of Privacy Practices (Sample)",
     description: "A plain-language sample of a clinic’s HIPAA notice: how health information may be used, when permission is needed, and the rights patients have.",
   },
   {
     path: "/accessibility",
-    title: "Accessibility Statement for Site & Clinics | Tovi",
+    title: "Accessibility Statement for Site & Clinics",
     description: "How Tovi Health approaches accessibility on this website and in its two Portland clinics, including keyboard use, reduced motion and step-free access.",
   },
 ];
 
-export const notFound: PageMeta = {
+/** The browser tab always starts with the site name. */
+const named = (page: PageMeta): PageMeta => ({ ...page, title: `${site.name} | ${page.title}` });
+
+export const pages = topics.map(named);
+
+export const notFound = named({
   path: "/404",
-  title: "Page not found | Tovi Health",
+  title: "Page not found",
   description: "This page does not exist or has moved.",
   noindex: true,
-};
+});
 
 export const metaFor = (pathname: string) => pages.find((p) => p.path === (pathname.replace(/\/+$/, "") || "/")) ?? notFound;

@@ -43,7 +43,7 @@ export const doctors: Doctor[] = [
     clinic: "pearl-district",
     days: { "pearl-district": [1, 2, 4, 5], sellwood: [3] },
     services: ["family-medicine", "womens-health", "chronic-care", "pediatrics", "lab-diagnostics", "telehealth"],
-    metaTitle: "Dr. Priya Raman, MD | Family Doctor, Pearl District",
+    metaTitle: "Dr. Priya Raman, Family Doctor, Pearl District",
     metaDescription: "Dr. Priya Raman is a family medicine doctor at Tovi’s Pearl District clinic in Portland. Speaks English and Tamil. Accepting new patients of all ages.",
     lead: "Family doctor for people who have been told it is probably nothing.",
     bio: [
@@ -67,7 +67,7 @@ export const doctors: Doctor[] = [
     clinic: "sellwood",
     days: { sellwood: [1, 2, 4, 6], "pearl-district": [3, 0] },
     services: ["family-medicine", "chronic-care", "lab-diagnostics", "telehealth"],
-    metaTitle: "Dr. Marcus Ellery, MD | Internal Medicine, Sellwood",
+    metaTitle: "Dr. Marcus Ellery, Internal Medicine, Sellwood",
     metaDescription: "Dr. Marcus Ellery practices internal medicine at Tovi Sellwood in Portland, with a focus on blood pressure, diabetes and heart health. English and French.",
     lead: "Internal medicine for the long run, one steady change at a time.",
     bio: [
@@ -91,7 +91,7 @@ export const doctors: Doctor[] = [
     clinic: "pearl-district",
     days: { "pearl-district": [1, 3, 5, 6] },
     services: ["womens-health", "family-medicine", "telehealth"],
-    metaTitle: "Nora Whitfield, FNP | Women’s Health, Pearl District",
+    metaTitle: "Nora Whitfield, FNP, Women’s Health",
     metaDescription: "Nora Whitfield is a family nurse practitioner leading women’s health at Tovi’s Pearl District clinic in Portland. See her focus areas and waitlist details.",
     lead: "Women’s health with the talking first and the exam second.",
     bio: [
@@ -115,7 +115,7 @@ export const doctors: Doctor[] = [
     clinic: "sellwood",
     days: { sellwood: [1, 2, 3, 5, 6], "pearl-district": [4, 0] },
     services: ["pediatrics", "lab-diagnostics", "telehealth"],
-    metaTitle: "Dr. Daniel Cho, MD | Pediatrician in Sellwood, Portland",
+    metaTitle: "Dr. Daniel Cho, Pediatrician in Sellwood",
     metaDescription: "Dr. Daniel Cho is a pediatrician at Tovi Sellwood in Portland, seeing newborns to teens. Well-child checks, vaccines and sick visits. English and Korean.",
     lead: "Pediatrician, sock-puppet owner, calm voice on a loud morning.",
     bio: [
