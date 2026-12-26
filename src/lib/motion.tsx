@@ -61,7 +61,7 @@ function parallaxImages(root: HTMLElement) {
   all(root, "[data-parallax-img]").forEach((frame) => {
     const img = frame.querySelector("img");
     if (!img) return;
-    const travel = () => Math.round((1 - num(frame.dataset.parallaxImg, 0.9)) * frame.offsetHeight * 0.7);
+    const travel = () => Math.round((1 - num(frame.dataset.parallaxImg, 0.9)) * frame.offsetHeight * 0.2);
     const fit = () => gsap.set(img, { top: -travel(), height: frame.offsetHeight + travel() * 2 });
     fit();
     gsap.fromTo(
